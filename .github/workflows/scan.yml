@@ -1,13 +1,13 @@
 # Siklus bot tiap 30 menit selama pasar forex buka (Minggu 22:00 UTC s/d Jumat 22:00 UTC).
-# Menit 7 dan 37 dipilih agar tidak bertabrakan dengan jam sibuk GitHub (menit 0).
+# Menit 12 dan 42 dipilih agar tidak bertabrakan dengan jam sibuk GitHub (menit 0).
 # Mematikan bot: GitHub > repo > Actions > ddm-scan > "..." > Disable workflow.
 name: ddm-scan
 
 on:
   schedule:
-    - cron: '7,37 22,23 * * 0'
-    - cron: '7,37 * * * 1-4'
-    - cron: '7,37 0-21 * * 5'
+    - cron: '12,42 22,23 * * 0'
+    - cron: '12,42 * * * 1-4'
+    - cron: '12,42 0-21 * * 5'
   workflow_dispatch:
     inputs:
       mode:
