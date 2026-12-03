@@ -11,8 +11,11 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'normal / test-telegram'
+        description: 'normal / test-telegram / notify'
         default: 'normal'
+      message:
+        description: 'Teks untuk mode notify (\n untuk baris baru)'
+        default: ''
 
 concurrency:
   group: ddm-scan
@@ -35,8 +38,16 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 -m ddm.main --test-telegram
 
+      - name: Kirim pesan dari tinjauan mingguan
+        if: github.event.inputs.mode == 'notify'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MSG: ${{ github.event.inputs.message }}
+        run: python3 -m ddm.main --notify "$MSG"
+
       - name: Jalankan satu siklus
-        if: github.event.inputs.mode != 'test-telegram'
+        if: github.event.inputs.mode != 'test-telegram' && github.event.inputs.mode != 'notify'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -44,7 +55,7 @@ jobs:
         run: python3 -m ddm.main
 
       - name: Simpan jurnal ke repo
-        if: github.event.inputs.mode != 'test-telegram'
+        if: github.event.inputs.mode != 'test-telegram' && github.event.inputs.mode != 'notify'
         run: |
           git config user.name "ddm-bot"
           git config user.email "ddm-bot@users.noreply.github.com"

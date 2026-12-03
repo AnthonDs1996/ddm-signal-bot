@@ -108,7 +108,7 @@ def run(args):
     if hc and hc[0] < cfg['health']['min_pf'] and rt['alerts'].get('health') != len(journal.closed(rows)):
         rt['alerts']['health'] = len(journal.closed(rows))
         out.append('ALARM METODE\n%d usulan terakhir: profit factor %.2f, win rate %.0f%%. Metode mungkin sudah tidak cocok dengan pasar. '
-                   'Perlu dibedah ulang bersama Claude (buka sesi proyek diam-diam-merayap).' % (hc[2], hc[0], hc[1]))
+                   'Usulan tetap berjalan (rem otomatis terbukti merugikan di backtest). Tinjauan mingguan Claude akan membedahnya.' % (hc[2], hc[0], hc[1]))
     for key, text in journal.findings(rows, cfg):
         if rt['alerts'].get('finding_' + key) != text.split(':')[1][:20]:
             rt['alerts']['finding_' + key] = text.split(':')[1][:20]
@@ -140,7 +140,10 @@ def main():
     ap.add_argument('--now')
     ap.add_argument('--force', action='store_true', help='abaikan jam pasar dan jendela keputusan (untuk uji)')
     ap.add_argument('--test-telegram', action='store_true')
+    ap.add_argument('--notify', help='kirim teks bebas ke Telegram (dipakai tinjauan mingguan)')
     a = ap.parse_args()
+    if a.notify:
+        sys.exit(0 if telegram.send(a.notify.replace('\\n', '\n')) else 1)
     if a.test_telegram:
         ok = telegram.send('Tes koneksi bot diam-diam-merayap berhasil. Usulan sinyal (paper) akan masuk ke chat ini.')
         sys.exit(0 if ok else 1)

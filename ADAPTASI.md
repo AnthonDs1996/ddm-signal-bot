@@ -1,0 +1,27 @@
+# Aturan adaptasi bot (opsi 3)
+
+## Otomatis penuh (tanpa intervensi, berjalan di GitHub)
+- Pemilihan mode harian fade / searah tren oleh shadow K=10 (terbukti di backtest).
+- Pencatatan, penilaian hasil, pelajaran per usulan, statistik per kondisi, alarm, ringkasan mingguan.
+
+## Otomatis lewat gerbang uji (dijalankan Claude dalam tinjauan mingguan)
+Perubahan KECIL yang boleh langsung diterapkan tanpa menunggu pemilik:
+- menambah atau mengeluarkan satu pasangan dari `config.json`.
+Syarat gerbang (semua wajib):
+1. Diuji pada data harga historis minimal 2 tahun dengan mesin `analysis/sim5.py` (keputusan jam 05 UTC, biaya 2 pip).
+2. Profit factor membaik di KEDUA periode (data latih dan data uji), dan drawdown tidak naik lebih dari 10%.
+3. Minimal 30 trade per periode.
+4. Hasil, alasan, dan cara membatalkan dicatat di bagian Riwayat di bawah, lalu dikabarkan ke Telegram.
+Aturan "matikan pasangan karena sedang rugi" sudah diuji dan GAGAL (lihat `../HASIL_ADAPTASI.md`), jadi tidak dipakai.
+
+## Perlu persetujuan pemilik
+Mengubah metode: SL/TP, offset, jam keputusan, mode, syarat entry, filter baru, sumber data, atau kode bot.
+Claude menulis usulan beserta hasil ujinya di `reviews/`, lalu menunggu persetujuan.
+
+## Batas tetap
+Bot tidak pernah menaruh order. Eksekusi di akun Pain77 selalu oleh pemilik.
+
+## Riwayat perubahan
+| Tanggal | Perubahan | Hasil uji | Cara membatalkan |
+|---|---|---|---|
+| 2026-12-03 | Versi awal: GBPJPY, EURJPY, CADJPY, CHFJPY, USDJPY | lihat HASIL_PERLUASAN.md | - |
