@@ -125,6 +125,11 @@ def run(args):
         if len(errors) == len(cfg['pairs']) and rt['alerts'].get('data_error') != today:
             rt['alerts']['data_error'] = today
             out.append('MASALAH DATA\nSemua sumber data gagal hari ini:\n' + '\n'.join(errors))
+    if args.demo:
+        for m in out or ['(tidak ada usulan pada waktu simulasi ini)']:
+            telegram.send('[UJI - BUKAN SINYAL NYATA, simulasi %s]\n\n%s' % (wib(now), m))
+        print('Uji selesai: %d pesan dikirim, jurnal tidak diubah.' % len(out))
+        return
     if args.dry_run:
         print('\n\n'.join(out) if out else '(tidak ada pesan)')
         return
@@ -140,6 +145,7 @@ def main():
     ap.add_argument('--now')
     ap.add_argument('--force', action='store_true', help='abaikan jam pasar dan jendela keputusan (untuk uji)')
     ap.add_argument('--test-telegram', action='store_true')
+    ap.add_argument('--demo', action='store_true', help='kirim hasil simulasi ke Telegram berlabel UJI, tanpa menyimpan jurnal')
     ap.add_argument('--notify', help='kirim teks bebas ke Telegram (dipakai tinjauan mingguan)')
     a = ap.parse_args()
     if a.notify:
