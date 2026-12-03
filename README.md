@@ -32,6 +32,7 @@ Kenapa keputusan hanya jam 05 UTC: pemicu intraday sudah diuji dan hasilnya lebi
 | `state/LAPORAN.md` | Statistik terbaru |
 | `state/PELAJARAN_OTOMATIS.md` | Pelajaran per usulan yang selesai |
 | `state/runtime.json` | Catatan kecil antar-run |
+| `reviews/` | Tinjauan mingguan oleh Claude (Sabtu pagi) |
 | `tools/setup_telegram.py` | Menghubungkan bot Telegram (dijalankan pemilik di Mac) |
 | `.github/workflows/scan.yml` | Jadwal GitHub Actions |
 
