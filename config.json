@@ -1,0 +1,18 @@
+{
+  "_catatan": "Pengaturan bot. Semua nilai berasal dari backtest di folder analysis (sim4, sim5). Ubah hanya setelah diuji ulang.",
+  "account_label": "Pain77Signal",
+  "pairs": {
+    "GBPJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 1,17 | 2026 PF 1,08"},
+    "EURJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 1,06 | 2026 PF 1,29"},
+    "CADJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 1,09 | 2026 PF 1,23"},
+    "CHFJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 0,97 | 2026 PF 1,53 (dipantau)"},
+    "USDJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 0,87 | 2026 PF 1,28 (dipantau)"}
+  },
+  "offset_pips": 26,
+  "expiry_hours": 48,
+  "shadow_k": 10,
+  "decision_window_utc": [5, 7],
+  "near_level_pips": 8,
+  "health": {"window": 20, "min_pf": 0.9},
+  "finding": {"min_n_each_side": 30, "min_diff_pct": 15}
+}
