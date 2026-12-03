@@ -1,0 +1,1 @@
+id,created_utc,pair,side,order_type,price,sl,tp,expiry_utc,sl_pips,tp_pips,mode,trend_d1,score_fade,score_trend,vs_sma50_h1,sma50_pattern,rsi_h1,rsi_stretched,near_yday_hl,near_swing24,near_swing72,near_bollinger,m30_align,m15_align,rsi_m30,rsi_m15,status,fill_utc,close_utc,result_pips,mfe_pips,mae_pips
