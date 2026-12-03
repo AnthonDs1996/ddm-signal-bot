@@ -24,4 +24,5 @@ Bot tidak pernah menaruh order. Eksekusi di akun Pain77 selalu oleh pemilik.
 ## Riwayat perubahan
 | Tanggal | Perubahan | Hasil uji | Cara membatalkan |
 |---|---|---|---|
+| 2026-12-03 | Kabar otomatis ke Telegram saat run terjadwal GitHub pertama berhasil (penanda uji mandiri) | uji lokal | hapus blok first_schedule di ddm/main.py |
 | 2026-12-03 | Versi awal: GBPJPY, EURJPY, CADJPY, CHFJPY, USDJPY | lihat HASIL_PERLUASAN.md | - |
