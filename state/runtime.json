@@ -1,4 +1,6 @@
 {
- "alerts": {},
+ "alerts": {
+  "first_cron": "2026-12-04 01:34"
+ },
  "decided": {}
 }
