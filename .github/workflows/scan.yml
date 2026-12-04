@@ -23,6 +23,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read   # untuk melihat apakah run sebelumnya juga gagal (alarm tidak berulang)
 
 jobs:
   scan:
@@ -72,3 +73,16 @@ jobs:
           git config user.email "ddm-bot@users.noreply.github.com"
           git add state
           git diff --cached --quiet || (git commit -m "jurnal: $(date -u '+%Y-%m-%d %H:%M') UTC" && git pull --rebase && git push)
+
+      - name: Alarm Telegram bila run gagal
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          # Kirim sekali saat mulai gagal; run gagal berikutnya yang beruntun tidak dikabarkan lagi.
+          prev=$(gh run list -R "$GITHUB_REPOSITORY" --workflow ddm-scan --status completed --limit 1 --json conclusion -q '.[0].conclusion' || echo "")
+          if [ "$prev" = "failure" ]; then echo "Run sebelumnya juga gagal; alarm sudah terkirim."; exit 0; fi
+          python3 -m ddm.main --notify "ALARM BOT: satu siklus GAGAL ($(date -u '+%Y-%m-%d %H:%M') UTC).\nBot tetap dicoba lagi tiap 30 menit. Pemeriksaan harian Claude akan memperbaikinya otomatis.\nDetail: $RUN_URL"
