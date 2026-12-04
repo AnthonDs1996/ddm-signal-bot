@@ -58,6 +58,14 @@ cron-job.org memanggil GitHub tiap 30 menit dengan token `ddm-cron-trigger` (fin
 - Kalau jadwal GitHub ternyata ikut jalan, tidak masalah: concurrency membuat run antre, dan keputusan dibatasi sekali per pasangan per hari.
 - Mematikan: nonaktifkan job di cron-job.org, atau hapus token di GitHub > Settings > Developer settings > Fine-grained tokens.
 
+## Perawatan otomatis
+- Bila satu siklus gagal, GitHub langsung mengirim "ALARM BOT" ke Telegram (sekali per rangkaian gagal).
+- Tugas Claude di Mac `ddm-cek-perbaiki-harian` (tiap hari 07:30 WIB) memeriksa run 24 jam terakhir,
+  memperbaiki bug operasional setelah lolos uji, mencatatnya di `ADAPTASI.md`, dan melapor ke Telegram.
+  Metode trading tidak pernah diubah oleh tugas ini. Tugas ini hanya jalan saat Mac dan aplikasi Claude menyala;
+  bila terlewat, ia berjalan saat aplikasi dibuka lagi.
+- Pengguna memilih agar bot tidak pernah dimatikan (4 Des 2026).
+
 ## Batas
 - Hasil backtest masih indikasi dan bergantung rezim pasar. Tahap ini paper trading.
 - Data Yahoo tidak resmi dan bisa tertunda; selalu cek harga di platform sebelum memasang order.

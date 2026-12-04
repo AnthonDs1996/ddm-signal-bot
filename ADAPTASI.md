@@ -24,6 +24,7 @@ Bot tidak pernah menaruh order. Eksekusi di akun Pain77 selalu oleh pemilik.
 ## Riwayat perubahan
 | Tanggal | Perubahan | Hasil uji | Cara membatalkan |
 |---|---|---|---|
+| 2026-12-04 | Alarm Telegram sekali saat siklus mulai gagal; tugas Mac harian `ddm-cek-perbaiki-harian` (07:30 WIB) memperbaiki bug operasional setelah lolos uji, tanpa mengubah metode | run normal sukses | hapus langkah "Alarm Telegram" di scan.yml; matikan tugas di Claude > Terjadwal |
 | 2026-12-04 | Mode `cron` untuk pemicu luar (cron-job.org) karena jadwal GitHub tidak pernah jalan; kabar Telegram sekali per jenis pemicu | uji lokal | hapus mode cron di scan.yml dan blok "Kabar sekali per jenis pemicu" di ddm/main.py |
 | 2026-12-03 | Kabar otomatis ke Telegram saat run terjadwal GitHub pertama berhasil (penanda uji mandiri) | uji lokal | hapus blok first_schedule di ddm/main.py |
 | 2026-12-03 | Versi awal: GBPJPY, EURJPY, CADJPY, CHFJPY, USDJPY | lihat HASIL_PERLUASAN.md | - |
