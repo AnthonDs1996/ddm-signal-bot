@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'normal / test-telegram / notify / demo'
+        description: 'normal / cron (pemicu luar cron-job.org) / test-telegram / notify / demo'
         default: 'normal'
       message:
         description: 'Teks untuk mode notify (\n untuk baris baru)'
@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # selalu jurnal terbaru, walau run sempat antre di belakang run lain
 
       - name: Tes Telegram
         if: github.event.inputs.mode == 'test-telegram'
@@ -55,17 +57,18 @@ jobs:
         run: python3 -m ddm.main --demo --now "$SIM_TIME"
 
       - name: Jalankan satu siklus
-        if: github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event_name == 'schedule'
+        if: github.event.inputs.mode == 'normal' || github.event.inputs.mode == 'cron' || github.event.inputs.mode == '' || github.event_name == 'schedule'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          DDM_TRIGGER: ${{ github.event_name == 'schedule' && 'schedule' || github.event.inputs.mode }}
         run: python3 -m ddm.main
 
       - name: Simpan jurnal ke repo
-        if: github.event.inputs.mode == 'normal' || github.event.inputs.mode == '' || github.event_name == 'schedule'
+        if: github.event.inputs.mode == 'normal' || github.event.inputs.mode == 'cron' || github.event.inputs.mode == '' || github.event_name == 'schedule'
         run: |
           git config user.name "ddm-bot"
           git config user.email "ddm-bot@users.noreply.github.com"
           git add state
-          git diff --cached --quiet || (git commit -m "jurnal: $(date -u '+%Y-%m-%d %H:%M') UTC" && git push)
+          git diff --cached --quiet || (git commit -m "jurnal: $(date -u '+%Y-%m-%d %H:%M') UTC" && git pull --rebase && git push)

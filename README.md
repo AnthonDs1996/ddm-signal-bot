@@ -48,6 +48,15 @@ python3 -m ddm.main --test-telegram                        # tes kirim (butuh to
 - Menyala terus selama workflow aktif. Mematikan: GitHub > Actions > ddm-scan > Disable workflow.
 - Tes manual: GitHub > Actions > ddm-scan > Run workflow (mode `normal` atau `test-telegram`).
 
+## Pemicu luar (cron-job.org)
+Jadwal bawaan GitHub (`schedule`) tidak pernah berjalan untuk repo ini (dicek 3-4 Des 2026), jadi bot juga dipicu dari luar:
+cron-job.org memanggil GitHub tiap 30 menit dengan token `ddm-cron-trigger` (fine-grained, hanya repo ini, izin Actions read/write).
+- URL: `https://api.github.com/repos/AnthonDs1996/ddm-signal-bot/actions/workflows/scan.yml/dispatches`, metode POST
+- Header: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`
+- Body: `{"ref":"main","inputs":{"mode":"cron"}}`
+- Kalau jadwal GitHub ternyata ikut jalan, tidak masalah: concurrency membuat run antre, dan keputusan dibatasi sekali per pasangan per hari.
+- Mematikan: nonaktifkan job di cron-job.org, atau hapus token di GitHub > Settings > Developer settings > Fine-grained tokens.
+
 ## Batas
 - Hasil backtest masih indikasi dan bergantung rezim pasar. Tahap ini paper trading.
 - Data Yahoo tidak resmi dan bisa tertunda; selalu cek harga di platform sebelum memasang order.

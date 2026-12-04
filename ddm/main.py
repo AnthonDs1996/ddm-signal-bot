@@ -104,10 +104,13 @@ def run(args):
             if p:
                 journal.add(rows, p); out.append(msg_proposal(p, cfg, rows))
             print('%s: %s' % (pair, 'usulan %s %s' % (p['order_type'], journal.fmt_price(pair, p['price'])) if p else 'tidak ada usulan, ' + why))
-    if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and not rt['alerts'].get('first_schedule'):
-        rt['alerts']['first_schedule'] = now.strftime(journal.T)
-        out.insert(0, 'KABAR BOT: jadwal otomatis GitHub BERHASIL berjalan sendiri (%s). Bot kini memantau pasar tiap 30 menit tanpa Mac Anda. '
-                      'Uji mandiri dianggap lolos.' % wib(now))
+    # Kabar sekali per jenis pemicu otomatis: jadwal GitHub sendiri, atau pemicu luar (cron-job.org, mode "cron").
+    trig = os.environ.get('DDM_TRIGGER', '')
+    src_name = {'schedule': 'jadwal otomatis GitHub', 'cron': 'pemicu otomatis cron-job.org'}.get(trig)
+    if src_name and not rt['alerts'].get('first_' + trig):
+        rt['alerts']['first_' + trig] = now.strftime(journal.T)
+        out.insert(0, 'KABAR BOT: %s BERHASIL menjalankan bot sendiri (%s). Bot kini memantau pasar tiap 30 menit tanpa Mac Anda. '
+                      'Uji mandiri dianggap lolos.' % (src_name, wib(now)))
     hc = journal.health(rows, cfg)
     if hc and hc[0] < cfg['health']['min_pf'] and rt['alerts'].get('health') != len(journal.closed(rows)):
         rt['alerts']['health'] = len(journal.closed(rows))
