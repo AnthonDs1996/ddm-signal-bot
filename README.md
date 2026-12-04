@@ -49,7 +49,8 @@ python3 -m ddm.main --test-telegram                        # tes kirim (butuh to
 - Tes manual: GitHub > Actions > ddm-scan > Run workflow (mode `normal` atau `test-telegram`).
 
 ## Pemicu luar (cron-job.org)
-Jadwal bawaan GitHub (`schedule`) tidak pernah berjalan untuk repo ini (dicek 3-4 Des 2026), jadi bot juga dipicu dari luar:
+Jadwal bawaan GitHub (`schedule`) tidak pernah berjalan untuk repo private di akun ini (dicek 3-4 Des 2026, juga di repo xauusd-signal-bot),
+jadi bot dipicu dari luar. Terpasang 4 Des 2026: job `ddm-signal-bot` di console.cron-job.org, tiap 30 menit (zona Asia/Jakarta), uji coba 204.
 cron-job.org memanggil GitHub tiap 30 menit dengan token `ddm-cron-trigger` (fine-grained, hanya repo ini, izin Actions read/write).
 - URL: `https://api.github.com/repos/AnthonDs1996/ddm-signal-bot/actions/workflows/scan.yml/dispatches`, metode POST
 - Header: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`
