@@ -1,6 +1,7 @@
 {
  "alerts": {
-  "first_cron": "2026-12-04 01:34"
+  "first_cron": "2026-12-04 01:34",
+  "first_schedule": "2026-12-04 13:37"
  },
  "decided": {
   "CADJPY": "2026-12-04",
