@@ -1,5 +1,6 @@
 {
  "alerts": {
+  "data_error": "2026-12-06",
   "first_cron": "2026-12-04 01:34",
   "first_schedule": "2026-12-04 13:37",
   "weekly": "2026-W49"
