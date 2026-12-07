@@ -24,6 +24,7 @@ Bot tidak pernah menaruh order. Eksekusi di akun Pain77 selalu oleh pemilik.
 ## Riwayat perubahan
 | Tanggal | Perubahan | Hasil uji | Cara membatalkan |
 |---|---|---|---|
+| 2026-12-07 | Perbaikan alarm palsu "MASALAH DATA" tiap pembukaan pekan: Yahoo baru punya bar baru sekitar Senin 07:00 WIB, jadi Senin 05:00-08:00 WIB bar Jumat dianggap wajar (`waiting_for_week_open` di ddm/main.py). Metode trading tidak berubah | dry-run biasa dan simulasi lolos; alarm tetap muncul untuk data basi di luar jeda itu | `git revert` commit "Perbaiki alarm palsu data saat pembukaan pekan" |
 | 2026-12-04 | Alarm Telegram sekali saat siklus mulai gagal; tugas Mac harian `ddm-cek-perbaiki-harian` (07:30 WIB) memperbaiki bug operasional setelah lolos uji, tanpa mengubah metode | run normal sukses | hapus langkah "Alarm Telegram" di scan.yml; matikan tugas di Claude > Terjadwal |
 | 2026-12-04 | Mode `cron` untuk pemicu luar (cron-job.org) karena jadwal GitHub tidak pernah jalan; kabar Telegram sekali per jenis pemicu | uji lokal | hapus mode cron di scan.yml dan blok "Kabar sekali per jenis pemicu" di ddm/main.py |
 | 2026-12-03 | Kabar otomatis ke Telegram saat run terjadwal GitHub pertama berhasil (penanda uji mandiri) | uji lokal | hapus blok first_schedule di ddm/main.py |

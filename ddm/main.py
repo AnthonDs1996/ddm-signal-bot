@@ -24,6 +24,13 @@ def market_open(now):
     return wd in (0, 1, 2, 3) or (wd == 4 and now.hour < 22) or (wd == 6 and now.hour >= 22)
 
 
+def waiting_for_week_open(now, last_bar):
+    """Yahoo baru punya bar pekan baru sekitar Senin 00:00 UTC, padahal pasar buka Minggu 22:00 UTC.
+    Selama jeda itu bar terakhir masih bar Jumat: wajar, bukan masalah data."""
+    reopening = (now.weekday() == 6 and now.hour >= 22) or (now.weekday() == 0 and now.hour < 1)
+    return reopening and now - last_bar < dt.timedelta(hours=60)
+
+
 def yn(v):
     return 'ya' if v else 'tidak'
 
@@ -90,7 +97,11 @@ def run(args):
         if args.now:
             h1 = [b for b in h1 if b[0] <= now]; m15 = [b for b in m15 if b[0] <= now]
         if not h1 or (now - h1[-1][0]) > dt.timedelta(hours=3):
-            errors.append('%s: data %s tertinggal (bar terakhir %s)' % (pair, src, h1[-1][0] if h1 else '-')); continue
+            if h1 and waiting_for_week_open(now, h1[-1][0]):
+                print('%s: menunggu bar pembukaan pekan (bar terakhir %s)' % (pair, h1[-1][0]))
+            else:
+                errors.append('%s: data %s tertinggal (bar terakhir %s)' % (pair, src, h1[-1][0] if h1 else '-'))
+            continue
         for r in journal.active(rows, pair):
             ev = journal.update(r, h1, now)
             if ev:
