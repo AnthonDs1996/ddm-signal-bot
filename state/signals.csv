@@ -4,4 +4,4 @@ id,created_utc,pair,side,order_type,price,sl,tp,expiry_utc,sl_pips,tp_pips,mode,
 20261207-CHFJPY,2026-12-07 05:00,CHFJPY,SELL,Sell Limit,188.737,189.237,187.737,2026-12-09 05:00,50,100,trend,turun,-70,230,bawah,False,36,False,False,False,False,True,False,False,48,45,expired,,2026-12-09 05:00,0,,
 20261208-CADJPY,2026-12-08 05:00,CADJPY,SELL,Sell Limit,112.774,113.274,111.774,2026-12-10 05:00,50,100,fade,naik,380,-220,bawah,False,43,False,False,False,False,True,True,True,53,54,loss,2026-12-08 16:00,2026-12-09 13:00,-50,17,50
 20261209-EURJPY,2026-12-09 05:00,EURJPY,BUY,Buy Limit,174.648,174.148,175.648,2026-12-11 05:00,50,100,fade,turun,80,-70,atas,False,61,False,False,False,False,False,False,False,73,62,pending,,,,,
-20261209-CHFJPY,2026-12-09 05:00,CHFJPY,SELL,Sell Limit,188.453,188.953,187.453,2026-12-11 05:00,50,100,trend,turun,-220,230,atas,True,56,False,False,False,False,False,True,True,86,66,filled,2026-12-09 08:00,,,21,33
+20261209-CHFJPY,2026-12-09 05:00,CHFJPY,SELL,Sell Limit,188.453,188.953,187.453,2026-12-11 05:00,50,100,trend,turun,-220,230,atas,True,56,False,False,False,False,False,True,True,86,66,filled,2026-12-09 08:00,,,21,39
