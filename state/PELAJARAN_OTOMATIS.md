@@ -20,3 +20,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Kondisi saat usulan: mode trend, tren D1 turun, harga di atas SMA50 H1, RSI H1 56, M30 ke arah limit: ya, M15: ya, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
 - Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
 
+### 20261209-EURJPY Buy Limit 174.648 -> LOSS -50 pip
+- Waktu: terisi 33 jam setelah usulan, selesai 5 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 22 pip (dari TP 100).
+- Kondisi saat usulan: mode fade, tren D1 turun, harga di atas SMA50 H1, RSI H1 61, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
+- Dugaan sebab: mode fade melawan tren D1 turun, dan tren melanjutkan.
+
