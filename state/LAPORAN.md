@@ -1,6 +1,6 @@
-# Laporan bot (dibuat otomatis 2026-12-13 23:30 UTC)
+# Laporan bot (dibuat otomatis 2026-12-14 00:00 UTC)
 
-Total usulan: 10 | aktif: 4 | selesai: 4 | kedaluwarsa: 2
+Total usulan: 10 | aktif: 1 | selesai: 4 | kedaluwarsa: 5
 
 Win rate 0% | net -200 pip | profit factor 0.00
 
