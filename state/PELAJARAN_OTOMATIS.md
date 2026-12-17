@@ -42,3 +42,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Sebelum TP, harga sempat melawan 13 pip (dari SL 50).
 - Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 43, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
 
+### 20261217-CHFJPY Sell Limit 185.966 -> LOSS -50 pip
+- Waktu: terisi 3 jam setelah usulan, selesai 2 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 37 pip (dari TP 100). Pelajaran: sempat profit besar lalu berbalik.
+- Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 40, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: ya.
+- Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
+
