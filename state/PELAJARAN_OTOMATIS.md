@@ -48,3 +48,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 40, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: ya.
 - Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
 
+### 20261216-USDJPY Buy Limit 161.736 -> LOSS -50 pip
+- Waktu: terisi 31 jam setelah usulan, selesai 0 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 22 pip (dari TP 100).
+- Kondisi saat usulan: mode trend, tren D1 naik, harga di atas SMA50 H1, RSI H1 51, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: ya, dekat swing 24 jam: ya, dekat Bollinger: tidak.
+- Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
+
