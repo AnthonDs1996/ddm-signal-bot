@@ -85,4 +85,13 @@ jobs:
           # Kirim sekali saat mulai gagal; run gagal berikutnya yang beruntun tidak dikabarkan lagi.
           prev=$(gh run list -R "$GITHUB_REPOSITORY" --workflow ddm-scan --status completed --limit 1 --json conclusion -q '.[0].conclusion' || echo "")
           if [ "$prev" = "failure" ]; then echo "Run sebelumnya juga gagal; alarm sudah terkirim."; exit 0; fi
-          python3 -m ddm.main --notify "ALARM BOT: satu siklus GAGAL ($(date -u '+%Y-%m-%d %H:%M') UTC).\nBot tetap dicoba lagi tiap 30 menit. Pemeriksaan harian Claude akan memperbaikinya otomatis.\nDetail: $RUN_URL"
+          msg="ALARM BOT: satu siklus GAGAL ($(date -u '+%Y-%m-%d %H:%M') UTC).\nBot tetap dicoba lagi tiap 30 menit. Pemeriksaan harian Claude akan memperbaikinya otomatis.\nDetail: $RUN_URL"
+          if [ -f ddm/main.py ]; then
+            python3 -m ddm.main --notify "$msg"
+          else
+            # Checkout gagal (gangguan jaringan GitHub): kode bot belum ada, jadi kirim langsung.
+            curl -fsS --retry 3 --retry-all-errors --max-time 30 -o /dev/null \
+              "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+              --data-urlencode "text=$(printf '%b' "$msg")"
+          fi
