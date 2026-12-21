@@ -67,3 +67,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Dugaan sebab: mode fade melawan tren D1 turun, dan tren melanjutkan.
 - Riwayat kondisi serupa: M30 bergerak ke arah limit: 6 usulan, win rate 33%; M15 bergerak ke arah limit: 5 usulan, win rate 40%.
 
+### 20261218-CHFJPY Sell Limit 186.135 -> LOSS -50 pip
+- Waktu: terisi 1 jam setelah usulan, selesai 72 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 40 pip (dari TP 100). Pelajaran: sempat profit besar lalu berbalik.
+- Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 52, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
+- Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
+
