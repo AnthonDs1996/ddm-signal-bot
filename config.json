@@ -1,6 +1,6 @@
 {
   "_catatan": "Pengaturan bot. Semua nilai berasal dari backtest di folder analysis (sim4, sim5). Ubah hanya setelah diuji ulang.",
-  "account_label": "Pain77Signal",
+  "account_label": "milik Anda",
   "pairs": {
     "GBPJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 1,17 | 2026 PF 1,08"},
     "EURJPY": {"sl": 50, "tp": 100, "backtest": "2025 PF 1,06 | 2026 PF 1,29"},

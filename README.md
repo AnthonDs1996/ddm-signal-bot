@@ -2,7 +2,7 @@
 
 Bot ini berjalan sendiri di GitHub Actions setiap 30 menit selama pasar forex buka (Senin pagi sampai Sabtu pagi WIB).
 Mac tidak perlu menyala. Bot **tidak pernah menaruh order**: ia mengirim usulan ke Telegram dan menilai hasilnya secara paper.
-Keputusan dan eksekusi di akun Pain77 selalu oleh pemilik akun.
+Keputusan dan eksekusi di akun pribadi selalu oleh pemilik akun.
 
 ## Cara kerja satu siklus
 1. Ambil harga H1 (1 tahun) dan M15 (5 hari) dari Yahoo Finance; cadangan Twelve Data bila kuncinya ada. M30 dibentuk dari M15.

@@ -19,7 +19,7 @@ Mengubah metode: SL/TP, offset, jam keputusan, mode, syarat entry, filter baru, 
 Claude menulis usulan beserta hasil ujinya di `reviews/`, lalu menunggu persetujuan.
 
 ## Batas tetap
-Bot tidak pernah menaruh order. Eksekusi di akun Pain77 selalu oleh pemilik.
+Bot tidak pernah menaruh order. Eksekusi di akun pribadi selalu oleh pemilik.
 
 ## Riwayat perubahan
 | Tanggal | Perubahan | Hasil uji | Cara membatalkan |
