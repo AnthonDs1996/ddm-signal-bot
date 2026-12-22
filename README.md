@@ -56,6 +56,7 @@ cron-job.org memanggil GitHub tiap 30 menit dengan token `ddm-cron-trigger` (fin
 - Header: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`
 - Body: `{"ref":"main","inputs":{"mode":"cron"}}`
 - Kalau jadwal GitHub ternyata ikut jalan, tidak masalah: concurrency membuat run antre, dan keputusan dibatasi sekali per pasangan per hari.
+- Repo ini publik sejak 22 Des 2026 supaya menit Actions gratis. Jangan pernah menulis token, chat ID, atau data akun di file, pesan commit, atau log.
 - Mematikan: nonaktifkan job di cron-job.org, atau hapus token di GitHub > Settings > Developer settings > Fine-grained tokens.
 
 ## Perawatan otomatis
