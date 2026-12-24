@@ -98,3 +98,10 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 36, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
 - Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
 
+### 20261214-CADJPY Sell Limit 112.493 -> LOSS -50 pip
+- Waktu: terisi 4 jam setelah usulan, selesai 245 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 95 pip (dari TP 100). Pelajaran: sempat profit besar lalu berbalik.
+- Kondisi saat usulan: mode fade, tren D1 naik, harga di bawah SMA50 H1, RSI H1 61, M30 ke arah limit: ya, M15: tidak, dekat high/low kemarin: ya, dekat swing 24 jam: ya, dekat Bollinger: ya.
+- Dugaan sebab: mode fade melawan tren D1 naik, dan tren melanjutkan.
+- Riwayat kondisi serupa: mode fade (melawan tren D1): 6 usulan, win rate 17%; entry dekat Bollinger H1: 6 usulan, win rate 0%; M30 bergerak ke arah limit: 9 usulan, win rate 33%.
+
