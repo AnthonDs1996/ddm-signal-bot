@@ -86,3 +86,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
 - Riwayat kondisi serupa: posisi SMA50 H1 sesuai pola channel: 5 usulan, win rate 20%; entry dekat Bollinger H1: 5 usulan, win rate 0%; M30 bergerak ke arah limit: 7 usulan, win rate 29%; M15 bergerak ke arah limit: 6 usulan, win rate 33%.
 
+### 20261223-CHFJPY Buy Limit 186.359 -> PROFIT +100 pip
+- Waktu: terisi 17 jam setelah usulan, selesai 8 jam setelah terisi.
+- Sebelum TP, harga sempat melawan 38 pip (dari SL 50).
+- Kondisi saat usulan: mode fade, tren D1 turun, harga di bawah SMA50 H1, RSI H1 32, M30 ke arah limit: ya, M15: ya, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
+- Riwayat kondisi serupa: mode fade (melawan tren D1): 5 usulan, win rate 20%; posisi SMA50 H1 sesuai pola channel: 6 usulan, win rate 33%; M30 bergerak ke arah limit: 8 usulan, win rate 38%; M15 bergerak ke arah limit: 7 usulan, win rate 43%.
+
