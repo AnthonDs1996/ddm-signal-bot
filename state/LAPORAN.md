@@ -1,13 +1,13 @@
-# Laporan bot (dibuat otomatis 2026-12-24 11:30 UTC)
+# Laporan bot (dibuat otomatis 2026-12-24 12:00 UTC)
 
-Total usulan: 26 | aktif: 5 | selesai: 15 | kedaluwarsa: 6
+Total usulan: 26 | aktif: 4 | selesai: 16 | kedaluwarsa: 6
 
-Win rate 27% | net -150 pip | profit factor 0.73
+Win rate 25% | net -200 pip | profit factor 0.67
 
 ## Per pasangan
 | Pasangan | n | Win rate | Net pip |
 |---|---|---|---|
-| GBPJPY | 1 | 0% | -50 |
+| GBPJPY | 2 | 0% | -100 |
 | EURJPY | 4 | 0% | -200 |
 | CADJPY | 1 | 0% | -50 |
 | CHFJPY | 7 | 43% | +100 |
@@ -16,14 +16,14 @@ Win rate 27% | net -150 pip | profit factor 0.73
 ## Kondisi (bahan belajar)
 | Kondisi | Ya: n / win rate | Tidak: n / win rate |
 |---|---|---|
-| mode fade (melawan tren D1) | 5 / 20% | 10 / 30% |
-| posisi SMA50 H1 sesuai pola channel | 6 / 33% | 9 / 22% |
-| RSI H1 jenuh searah order | 3 / 67% | 12 / 17% |
-| entry dekat high/low kemarin | 2 / 0% | 13 / 31% |
-| entry dekat swing 24 jam | 3 / 0% | 12 / 33% |
-| entry dekat swing 72 jam | 2 / 0% | 13 / 31% |
-| entry dekat Bollinger H1 | 5 / 0% | 10 / 40% |
-| M30 bergerak ke arah limit | 8 / 38% | 7 / 14% |
-| M15 bergerak ke arah limit | 7 / 43% | 8 / 12% |
+| mode fade (melawan tren D1) | 5 / 20% | 11 / 27% |
+| posisi SMA50 H1 sesuai pola channel | 6 / 33% | 10 / 20% |
+| RSI H1 jenuh searah order | 3 / 67% | 13 / 15% |
+| entry dekat high/low kemarin | 2 / 0% | 14 / 29% |
+| entry dekat swing 24 jam | 3 / 0% | 13 / 31% |
+| entry dekat swing 72 jam | 2 / 0% | 14 / 29% |
+| entry dekat Bollinger H1 | 5 / 0% | 11 / 36% |
+| M30 bergerak ke arah limit | 8 / 38% | 8 / 12% |
+| M15 bergerak ke arah limit | 7 / 43% | 9 / 11% |
 
 Sampel kecil = anekdot. Kandidat aturan baru muncul hanya jika tiap sisi minimal 30 usulan.

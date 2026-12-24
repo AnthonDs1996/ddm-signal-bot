@@ -92,3 +92,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Kondisi saat usulan: mode fade, tren D1 turun, harga di bawah SMA50 H1, RSI H1 32, M30 ke arah limit: ya, M15: ya, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
 - Riwayat kondisi serupa: mode fade (melawan tren D1): 5 usulan, win rate 20%; posisi SMA50 H1 sesuai pola channel: 6 usulan, win rate 33%; M30 bergerak ke arah limit: 8 usulan, win rate 38%; M15 bergerak ke arah limit: 7 usulan, win rate 43%.
 
+### 20261223-GBPJPY Sell Limit 206.511 -> LOSS -50 pip
+- Waktu: terisi 2 jam setelah usulan, selesai 28 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 85 pip (dari TP 100). Pelajaran: sempat profit besar lalu berbalik.
+- Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 36, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
+- Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
+
