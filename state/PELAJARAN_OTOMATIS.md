@@ -112,3 +112,10 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Dugaan sebab: mode fade melawan tren D1 turun, dan tren melanjutkan.
 - Riwayat kondisi serupa: mode fade (melawan tren D1): 7 usulan, win rate 14%.
 
+### 20261221-EURJPY Sell Limit 173.056 -> LOSS -50 pip
+- Waktu: terisi 7 jam setelah usulan, selesai 162 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 83 pip (dari TP 100). Pelajaran: sempat profit besar lalu berbalik.
+- Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 58, M30 ke arah limit: tidak, M15: ya, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: ya.
+- Dugaan sebab: mode searah, tetapi pasar berbalik (mean reversion).
+- Riwayat kondisi serupa: entry dekat Bollinger H1: 7 usulan, win rate 0%; M15 bergerak ke arah limit: 8 usulan, win rate 38%.
+
