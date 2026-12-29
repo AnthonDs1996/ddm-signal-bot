@@ -131,3 +131,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Sebelum TP, harga sempat melawan 20 pip (dari SL 50).
 - Kondisi saat usulan: mode trend, tren D1 naik, harga di atas SMA50 H1, RSI H1 59, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
 
+### 20261229-GBPJPY Sell Limit 208.120 -> PROFIT +100 pip
+- Waktu: terisi 3 jam setelah usulan, selesai 10 jam setelah terisi.
+- Sebelum TP, harga sempat melawan 28 pip (dari SL 50).
+- Kondisi saat usulan: mode trend, tren D1 turun, harga di atas SMA50 H1, RSI H1 59, M30 ke arah limit: ya, M15: tidak, dekat high/low kemarin: ya, dekat swing 24 jam: ya, dekat Bollinger: tidak.
+- Riwayat kondisi serupa: posisi SMA50 H1 sesuai pola channel: 8 usulan, win rate 38%; entry dekat swing 24 jam: 5 usulan, win rate 20%; M30 bergerak ke arah limit: 11 usulan, win rate 36%.
+
