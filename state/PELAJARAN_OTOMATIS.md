@@ -137,3 +137,9 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Kondisi saat usulan: mode trend, tren D1 turun, harga di atas SMA50 H1, RSI H1 59, M30 ke arah limit: ya, M15: tidak, dekat high/low kemarin: ya, dekat swing 24 jam: ya, dekat Bollinger: tidak.
 - Riwayat kondisi serupa: posisi SMA50 H1 sesuai pola channel: 8 usulan, win rate 38%; entry dekat swing 24 jam: 5 usulan, win rate 20%; M30 bergerak ke arah limit: 11 usulan, win rate 36%.
 
+### 20261228-EURJPY Sell Limit 173.622 -> PROFIT +100 pip
+- Waktu: terisi -1 jam setelah usulan, selesai 46 jam setelah terisi.
+- Sebelum TP, harga sempat melawan 48 pip (dari SL 50).
+- Kondisi saat usulan: mode trend, tren D1 turun, harga di atas SMA50 H1, RSI H1 83, M30 ke arah limit: ya, M15: ya, dekat high/low kemarin: tidak, dekat swing 24 jam: ya, dekat Bollinger: tidak.
+- Riwayat kondisi serupa: posisi SMA50 H1 sesuai pola channel: 9 usulan, win rate 44%; entry dekat swing 24 jam: 6 usulan, win rate 33%; M30 bergerak ke arah limit: 12 usulan, win rate 42%; M15 bergerak ke arah limit: 10 usulan, win rate 40%.
+
