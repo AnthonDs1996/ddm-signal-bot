@@ -32,4 +32,4 @@ id,created_utc,pair,side,order_type,price,sl,tp,expiry_utc,sl_pips,tp_pips,mode,
 20261229-GBPJPY,2026-12-29 05:00,GBPJPY,SELL,Sell Limit,208.120,208.620,207.120,2026-12-31 05:00,50,100,trend,turun,-70,80,atas,True,59,False,True,True,True,False,True,False,57,49,win,2026-12-29 08:00,2026-12-29 18:00,100,100,28
 20261229-USDJPY,2026-12-29 05:00,USDJPY,BUY,Buy Limit,162.372,161.872,163.372,2026-12-31 05:00,50,100,trend,naik,-220,380,atas,False,57,False,False,True,False,False,True,True,44,50,filled,2026-12-30 04:00,,,39,33
 20261230-GBPJPY,2026-12-30 05:00,GBPJPY,SELL,Sell Limit,206.934,207.434,205.934,2027-01-01 05:00,50,100,trend,turun,-70,80,bawah,False,17,False,False,False,False,False,False,False,31,25,filled,2026-12-30 05:00,,,59,5
-20261230-EURJPY,2026-12-30 05:00,EURJPY,BUY,Buy Limit,172.266,171.766,173.266,2027-01-01 05:00,50,100,fade,turun,230,230,bawah,True,18,True,False,True,True,False,True,True,30,20,filled,2026-12-30 13:00,,,15,8
+20261230-EURJPY,2026-12-30 05:00,EURJPY,BUY,Buy Limit,172.266,171.766,173.266,2027-01-01 05:00,50,100,fade,turun,230,230,bawah,True,18,True,False,True,True,False,True,True,30,20,filled,2026-12-30 13:00,,,15,9
