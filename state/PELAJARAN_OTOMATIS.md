@@ -148,3 +148,10 @@ Ditulis bot setiap kali usulan selesai. Bahan tinjauan, bukan aturan.
 - Sebelum TP, harga sempat melawan 5 pip (dari SL 50).
 - Kondisi saat usulan: mode trend, tren D1 turun, harga di bawah SMA50 H1, RSI H1 17, M30 ke arah limit: tidak, M15: tidak, dekat high/low kemarin: tidak, dekat swing 24 jam: tidak, dekat Bollinger: tidak.
 
+### 20261230-EURJPY Buy Limit 172.266 -> LOSS -50 pip
+- Waktu: terisi 8 jam setelah usulan, selesai 18 jam setelah terisi.
+- Sebelum SL, harga sempat menguntungkan 15 pip (dari TP 100).
+- Kondisi saat usulan: mode fade, tren D1 turun, harga di bawah SMA50 H1, RSI H1 18, M30 ke arah limit: ya, M15: ya, dekat high/low kemarin: tidak, dekat swing 24 jam: ya, dekat Bollinger: tidak.
+- Dugaan sebab: mode fade melawan tren D1 turun, dan tren melanjutkan.
+- Riwayat kondisi serupa: mode fade (melawan tren D1): 8 usulan, win rate 12%; posisi SMA50 H1 sesuai pola channel: 10 usulan, win rate 40%; RSI H1 jenuh searah order: 5 usulan, win rate 60%; entry dekat swing 24 jam: 7 usulan, win rate 29%; entry dekat swing 72 jam: 5 usulan, win rate 40%; M30 bergerak ke arah limit: 13 usulan, win rate 38%; M15 bergerak ke arah limit: 11 usulan, win rate 36%.
+
